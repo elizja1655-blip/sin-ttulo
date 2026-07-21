@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="W+V%HNk..{9vayV37P25" x="0" y="0"><statement name="HANDLER"><block type="device_pause" id="m0Mdm{-cj2v5BE{:z7.;"><value name="pause"><shadow type="timePicker" id="e4C-?zvQP:ngY4$Z@0iB"><field name="ms">1000</field></shadow></value></block></statement></block></xml>
